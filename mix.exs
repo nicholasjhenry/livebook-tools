@@ -28,7 +28,7 @@ defmodule LivebookTools.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:livebook, "~> 0.15.1", runtime: false}
+      {:livebook, "~> 0.17.3", runtime: false}
     ]
   end
 end
